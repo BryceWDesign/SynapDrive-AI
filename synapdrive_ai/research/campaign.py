@@ -142,7 +142,7 @@ def evaluate(path: Path, budget: int = BUDGET) -> dict:
             for offset, i in enumerate(audit):
                 prob = current.predict(bank[f][i:i + 1], temp)[0]
                 online.append(prob)
-                recent.append(i)
+                recent.append(int(i))
                 if len(recent) == 5 and offset + 1 < len(audit):
                     history.extend(recent)
                     # Fixed window: keep original discovery labels and at most 15 new labels.

@@ -86,7 +86,7 @@ def fit(x: np.ndarray, y: np.ndarray, weights: np.ndarray) -> Model:
     lr.fit((x - mean) / scale, y, sample_weight=weights)
     if not np.array_equal(lr.classes_, CLASSES):
         raise ValueError("class order mismatch")
-    return Model(mean, scale, lr.coef_.copy(), lr.intercept_.copy())
+    return Model(mean, scale, np.asarray(lr.coef_).copy(), np.asarray(lr.intercept_).copy())
 
 
 def personalized(bank: dict[str, np.ndarray], prior: np.ndarray, prior_y: np.ndarray,
