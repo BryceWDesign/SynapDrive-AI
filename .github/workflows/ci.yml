@@ -8,6 +8,9 @@ jobs:
   test:
     name: test (${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
     strategy:
       fail-fast: false
       matrix:
@@ -42,6 +45,9 @@ jobs:
       - name: Run release validation
         run: |
           python -m scripts.validate_release --out validation.json
+
+      - name: Verify archived adaptive research evidence
+        run: python -m synapdrive_ai.v3 --verify results/v3-recorded-eeg.json
 
       - name: Upload coverage artifact
         uses: actions/upload-artifact@v4

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "synapdrive-ai"
-version = "2.0.0"
-description = "Governed neuroadaptive shared-autonomy runtime for simulation and labeled EEG research data"
+version = "3.0.0"
+description = "Adaptive EEG research and governed assistive-access simulation"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
@@ -26,6 +26,7 @@ dev = [
 
 [project.scripts]
 synapdrive-v2 = "synapdrive_ai.v2:main"
+synapdrive-v3 = "synapdrive_ai.v3:main"
 synapdrive-ai = "synapdrive_ai.main.cli:main"
 synapdrive-dashboard = "synapdrive_ai.interface.web_dashboard:main"
 synapdrive-benchmark = "synapdrive_ai.benchmarking.cli:main"

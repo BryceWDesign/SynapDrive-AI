@@ -1,4 +1,13 @@
-# Architecture: executable v2.0.0
+# Architecture: 3.0.0
+
+The new `synapdrive_ai.research` package is a separate offline analysis path.
+It computes per-epoch representations, fits competing probabilistic models,
+queries labels through an explicit callback, selects candidates using earlier
+observations, and evaluates frozen and supervised revision arms. It exports
+research evidence only; no intent packets, permits or action endpoints are
+created. See [Adaptive research](ADAPTIVE_RESEARCH.md).
+
+## Preserved governed runtime (2.0 architecture)
 
 The canonical trusted simulation API is `SynapDrivePipeline`. Input records pass
 strict finite/type/size validation before optimization, uncertainty computation,

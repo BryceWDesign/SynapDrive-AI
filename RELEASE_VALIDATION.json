@@ -857,7 +857,7 @@
   "concurrency": {
     "threads": 8,
     "cycles": 800,
-    "elapsed_s": 0.9735001050000847
+    "elapsed_s": 0.5752270769999086
   },
   "remote_ci_verified": false,
   "physical_safety_verified": false,

@@ -1,33 +1,29 @@
-# Local release verification: 2.0.0
+# Local release verification: 3.0.0
 
-Verified on Linux x86_64, Python 3.12.14. The runtime contains
-new executable implementations; it is no longer the original design-only package.
+Executed on Linux x86_64, Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0,
+scikit-learn 1.8.0. The original source archive manifest verified before changes.
 
 | Check | Observed result |
 | --- | --- |
-| Pytest | 225 passed; zero failed, errored or skipped |
-| Ruff | Passed |
-| Pyright | Zero errors, zero warnings |
-| Statement coverage | 73.32% |
-| Branch coverage | 57.04% |
-| Combined statement/branch coverage | 70.21% |
-| Independent fault fixtures | 120 cases passed, including clean acceptance controls |
-| Declared 1D recoverable states | 933 stopped inside the envelope; zero failures |
-| Concurrency | 800 successful cycles, eight threads; complete valid ledger |
-| Build | Source distribution and wheel built successfully |
-| Installed-wheel checks | Demo, EEG reproduction, command recording and rejection-feedback replay passed outside checkout |
-| Original data | All 24 source EDF hashes matched the official manifest |
-| Remote GitHub Actions | Unverified |
+| Full pytest suite | 243 passed (225 existing, 18 new); no failures or skips |
+| Coverage | 72.30% combined statement/branch coverage (CI threshold 50%) |
+| Warnings | 128 SQLite connection ResourceWarnings from existing runtime |
+| Compile | `compileall` succeeded |
+| Software release validator | All six checks passed; 120 fault cases; 933 recoverable plant states; 800 concurrent cycles |
+| Wheel | Built with installed setuptools; installed into a separate directory |
+| Installed wheel | Version 3.0.0, v2 demo, v3 report verification and full v3 campaign passed outside source checkout |
+| Reproduction | Installed-wheel v3 report exactly matched the archived JSON on the local environment |
+| Source preservation | 127 original Python files byte-identical; only original Python change was package version |
+| Licensing and dataset | Original Apache-2.0 license and bundled EEG data byte-identical |
+| Ruff and Pyright | Not run: tools unavailable; dependency download failed due to network/DNS restriction |
+| Source distribution | Not built |
+| Remote GitHub Actions | Not run or verified |
 
-Coverage excludes the test source. The existing suite was extended with audit regression,
-state/replay/permit tests and real-data inference. One third-party AnyIO plugin emitted
-a deprecation warning. All recorded-data predictions and artifact identities reproduced
-from the installed wheel.
+The original runtime's SQLite resource warnings remain unresolved; no warnings
+were suppressed. CI retains the existing lint, type checking, coverage and
+software validation requirements and adds archived research-evidence verification.
+The new pytest campaign executes the adaptive research against bundled data.
 
-The original design is not fully complete. Recorded EEG performance remains inadequate
-for a dependable-control claim; 3 of 7 admitted actions were wrong. See `RESULTS.md` and
-`docs/REQUIREMENT_STATUS.json`. Passing these software checks does not establish clinical
-benefit, hardware safety, OS isolation, or remote CI status.
-
-Reproduce with `python -m pytest -q`, `python -m ruff check .`, `python -m pyright`,
-`python -m scripts.validate_release`, and `python -m synapdrive_ai.v2 eeg`.
+The research models are not authorized for execution. Their measured balanced
+accuracy is below the existing CSP baseline. See `RESULTS.md` for full negative
+findings. Passing these software checks does not establish clinical readiness.

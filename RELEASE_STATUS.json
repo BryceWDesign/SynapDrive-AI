@@ -1,54 +1,60 @@
 {
-  "schema": "synapdrive.release-status.v2",
-  "date_local": "2026-11-02",
-  "timezone": "America/Phoenix",
-  "runtime_version": "2.0.0",
-  "executable_upgrade_implemented": true,
-  "software_verification_passed": true,
-  "tests": {
-    "tests": 225,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0
-  },
-  "lint": "passed",
-  "typecheck": {
-    "errors": 0,
-    "warnings": 0
-  },
-  "coverage": {
-    "statements": 73.31618334892423,
-    "branches": 57.04365079365079,
-    "combined": 70.21196063588191
-  },
-  "build": "sdist and wheel passed; installed-wheel commands passed outside source checkout",
+  "schema": "synapdrive.release-status.v3",
+  "runtime_version": "3.0.0",
+  "scope": "offline adaptive EEG research extension; existing simulation runtime preserved",
   "environment": {
     "os": "Linux",
     "architecture": "x86_64",
-    "python": "3.12.14"
+    "python": "3.13.5"
   },
-  "entire_original_design_complete": false,
-  "requirement_status_counts": {
-    "implemented-scoped": 24,
-    "partial": 12,
-    "external-validation-required": 2,
-    "not-implemented": 2
+  "baseline_archive_sha256": "0dd059e0ad4bc5cb1c6ce9f6bc610f4796913f4e32cc44cc052d5c05a1946c33",
+  "baseline_manifest_verified": true,
+  "original_python_files_unchanged": 127,
+  "original_python_files_changed": [
+    "synapdrive_ai/__init__.py"
+  ],
+  "license_unchanged": true,
+  "data_unchanged": true,
+  "local_tests": {
+    "passed": 243,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 128,
+    "warning_kind": "existing SQLite connection ResourceWarning",
+    "combined_statement_branch_coverage_percent": 72.3
   },
-  "dependable_neural_control_established": false,
-  "intended_user_benefit_established": false,
-  "hardware_validated": false,
-  "os_sandbox_implemented": false,
+  "compileall": "passed",
+  "software_validation_passed": true,
+  "wheel_built": true,
+  "installed_wheel_demo_passed": true,
+  "installed_wheel_research_exact_report_match": true,
+  "source_distribution_built": false,
+  "lint": "not run; tool unavailable and network/DNS blocked installation",
+  "typecheck": "not run; tool unavailable and network/DNS blocked installation",
   "remote_github_ci_verified": false,
-  "recorded_eeg": {
-    "subjects": 8,
-    "evaluation_epochs": 240,
-    "mean_balanced_accuracy": 0.495188492063492,
-    "qualified_models": 2,
-    "admitted_actions": 7,
-    "correct_admitted": 4,
-    "incorrect_admitted": 3,
-    "idle_false_activations_observed": 0
+  "research_report_verified": true,
+  "research_aggregate_balanced_accuracy": {
+    "csp_full": 0.495188492063492,
+    "full_label_search": 0.4652777777777778,
+    "active_frozen": 0.4466269841269841,
+    "active_fixed_logcov": 0.442609126984127,
+    "active_prequential": 0.4636904761904762,
+    "active_shadow_repair": 0.45848214285714284,
+    "random_frozen": 0.42276785714285714,
+    "random_fixed_logcov": 0.4162202380952381,
+    "random_prequential": 0.4538690476190476,
+    "random_shadow_repair": 0.43189484126984123
   },
-  "remaining_gaps_document": "docs/REQUIREMENT_STATUS.json",
-  "warning": "One third-party AnyIO pytest-plugin deprecation warning; no tests failed or skipped."
+  "channel_fault_totals": {
+    "injected": 2160,
+    "full_excluded": 2160,
+    "research_eligible": 1620,
+    "correct": 873
+  },
+  "research_models_operationally_qualified": false,
+  "clinical_benefit_verified": false,
+  "physical_safety_verified": false,
+  "dependable_neural_control_established": false,
+  "complete_roadmap_implemented": false,
+  "report": "results/v3-recorded-eeg.json"
 }

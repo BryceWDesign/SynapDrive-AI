@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.0.0
+
+Added a separate offline research path for probabilistic representation search,
+population-prior personalization, active label acquisition, matched random
+controls, supervised chronological updates, delayed shadow evaluation and
+single-channel fault analysis. Added trial-level evidence, a report verifier
+and regression tests. The original CSP decoder and governed execution path
+remain unchanged; the research models cannot dispatch actions. Recorded results
+include negative findings and do not establish improved operational decoding.
+
 ## 2.0.0
 
 Implemented strict canonical admission, exact commands/capabilities, durable dispatch
